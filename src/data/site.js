@@ -2,9 +2,12 @@
 // quand un lien ou une adresse change.
 export const SITE_URL = 'https://mourchidfolarin.vercel.app'
 
+export const CV_HREF = '/FOLARIN-Mourchid-Olawale-CV-2026.pdf'
+export const CV_FILENAME = 'FOLARIN-Mourchid-Olawale-CV-2026.pdf'
+
 export const profile = {
     name: 'Mourchid FOLARIN',
-    role: 'Développeur backend orienté cybersécurité & réseaux',
+    role: 'Cybersécurité offensive & Backend — en formation vers le DevSecOps',
     school: 'L3 Informatique & Télécoms · INSTI Lokossa (UNSTIM)',
     location: 'Lokossa · Cotonou, Bénin',
     timezone: 'Africa/Porto-Novo',

@@ -1,12 +1,13 @@
 import { motion, useScroll, useTransform } from 'motion/react'
 import { useRef } from 'react'
+import { CV_FILENAME, CV_HREF } from '../../data/site.js'
 import Button from '../ui/Button.jsx'
 import Counter from '../ui/Counter.jsx'
 import RingBadge from '../ui/RingBadge.jsx'
 
 const STATS = [
-    { value: 27, suffix: 'ᵉ', label: 'sur 1 014 équipes', sub: 'CSCTF 2026, top 3 %' },
-    { value: 15, label: 'projets documentés', sub: 'backend, sécurité, IoT, IA' },
+    { value: 27, suffix: 'ᵉ', label: 'place au CSCTF 2026', sub: 'CTF international, 48 h' },
+    { value: 16, label: 'projets documentés', sub: 'backend, sécurité, IoT, IA' },
     { value: 9, label: 'compétitions', sub: 'dont 4 podiums' },
     { text: 'L3', label: 'Informatique & Télécoms', sub: 'INSTI Lokossa' },
 ]
@@ -44,23 +45,27 @@ export default function Hero() {
                                 <span className="caret" aria-hidden="true" />
                             </span>
                         </span>
-                        <span className="sr-only">, développeur backend orienté cybersécurité et réseaux</span>
+                        <span className="sr-only">, cybersécurité offensive et backend, en formation vers le DevSecOps</span>
                     </h1>
                     <p className="lead hero__lead hero-fade" style={{ '--d': '0.25s' }}>
-                        <strong>Développeur backend orienté cybersécurité.</strong> Je conçois des API Laravel robustes et je
-                        teste leurs failles comme le ferait un attaquant. Étudiant en L3 à l'INSTI Lokossa, au Bénin.
+                        <strong>Cybersécurité offensive &amp; Backend — en formation vers le DevSecOps.</strong> Je conçois
+                        des API Laravel robustes et je teste leurs failles comme le ferait un attaquant. Étudiant en L3 à
+                        l'INSTI Lokossa, au Bénin, je m'appuie sur Linux, les réseaux et l'IoT pour cette spécialisation.
                     </p>
                     <div className="hero__actions hero-fade" style={{ '--d': '0.35s' }}>
                         <Button to="/projets" variant="primary" icon="arrow-right">
                             Voir mes projets
+                        </Button>
+                        <Button href={CV_HREF} download={CV_FILENAME} icon="download">
+                            Télécharger mon CV
                         </Button>
                         <Button to="/contact">Me contacter</Button>
                     </div>
                     <div className="hero__proof hero-fade" style={{ '--d': '0.45s' }}>
                         <span className="rank-bars" aria-hidden="true" />
                         <p>
-                            <strong>Top 3 % au CSCTF 2026</strong>
-                            27ᵉ sur 1 014 équipes, CTF international
+                            <strong>CSCTF 2026</strong>
+                            27ᵉ place, CTF international
                         </p>
                     </div>
                 </div>

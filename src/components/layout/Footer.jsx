@@ -20,7 +20,7 @@ export default function Footer() {
                 <div className="footer__top">
                     <div className="footer__brand">
                         <Logo />
-                        <p>Développeur backend orienté cybersécurité &amp; réseaux. Lokossa · Cotonou, Bénin.</p>
+                        <p>Cybersécurité offensive &amp; Backend — en formation vers le DevSecOps. Lokossa · Cotonou, Bénin.</p>
                     </div>
                     <nav aria-label="Pied de page">
                         <h2 className="footer__title">Pages</h2>

@@ -2,7 +2,7 @@
   "name": "mourchid-folarin-portfolio",
   "private": true,
   "version": "2.0.0",
-  "description": "Portfolio de Mourchid FOLARIN — développeur backend orienté cybersécurité & réseaux",
+  "description": "Portfolio de Mourchid FOLARIN — cybersécurité offensive & backend, en formation vers le DevSecOps",
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/prerender.mjs",

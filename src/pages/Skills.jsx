@@ -44,8 +44,8 @@ export default function Skills() {
                         Ce que je maîtrise, <span className="accent">ce que j'apprends</span>.
                     </>
                 }
-                lead="Chaque compétence ci-dessous a été pratiquée sur des projets réels, en compétition CTF ou en environnement de test."
-                emblem={{ icon: 'code', chips: ['Laravel · PHP', 'OWASP Top 10', 'Wireshark'] }}
+                lead="Chaque compétence ci-dessous a été pratiquée sur des projets réels, en compétition CTF ou en environnement de test. Je me forme actuellement au DevSecOps, à partir de cette base."
+                emblem={{ icon: 'code', chips: ['Laravel · PHP', 'OWASP Top 10', 'DevSecOps · en cours'] }}
             />
 
             {domains.map((domain, index) => (
@@ -84,7 +84,12 @@ export default function Skills() {
             <section className="domain" aria-labelledby="learning-title">
                 <DomainLine />
                 <div className="container">
-                    <DomainHead num="05" title="En cours d'apprentissage" intro="Les briques que j'étudie en ce moment." id="learning-title" />
+                    <DomainHead
+                        num="05"
+                        title="En cours d'apprentissage"
+                        intro="Je me forme actuellement au DevSecOps : Docker, CI/CD et sécurisation de pipelines, en m'appuyant sur la cybersécurité offensive, le backend, Linux et les réseaux."
+                        id="learning-title"
+                    />
                     <RevealGroup as="ul" className="learning">
                         {learning.map((item) => (
                             <motion.li key={item.title} variants={revealItem}>

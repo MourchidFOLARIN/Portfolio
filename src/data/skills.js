@@ -92,10 +92,17 @@ export const domains = [
 ]
 
 export const learning = [
-    { title: 'Docker', text: 'Conteneurisation de services, Dockerfile, docker-compose et environnements de test isolés.' },
+    {
+        title: 'DevSecOps',
+        text: 'Orientation actuelle : intégrer la sécurité dans la livraison, à partir de ma base en cybersécurité offensive, backend, Linux et réseaux.',
+    },
+    { title: 'Docker', text: 'Conteneurisation de services, Dockerfile, docker-compose, images durcies et environnements de test isolés.' },
+    {
+        title: 'CI/CD & sécurisation de pipelines',
+        text: 'Intégration continue avec GitHub Actions, tests automatiques à chaque push, et contrôles de sécurité dans le pipeline.',
+    },
     { title: 'PostgreSQL', text: 'Fonctionnalités avancées, types JSON / UUID et requêtes complexes.' },
     { title: 'OAuth2 & OpenID', text: 'Délégation d’accès, jetons d’actualisation et flux multi-clients.' },
-    { title: 'CI/CD & automatisation', text: 'Intégration continue avec GitHub Actions et tests automatiques à chaque push.' },
     { title: 'Nginx & reverse proxy', text: 'Configuration de serveur web, équilibrage de charge de base et certificats TLS.' },
     { title: 'Sécurité réseau avancée', text: 'Pare-feu UFW / iptables, segmentation VLAN et durcissement des configurations.' },
 ]

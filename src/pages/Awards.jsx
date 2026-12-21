@@ -1,17 +1,13 @@
-import { motion } from 'motion/react'
 import CtaBlock from '../components/home/CtaBlock.jsx'
 import Card from '../components/ui/Card.jsx'
 import Counter from '../components/ui/Counter.jsx'
 import PageHeader from '../components/ui/PageHeader.jsx'
 import Reveal, { RevealGroup, revealItem } from '../components/ui/Reveal.jsx'
-import { Tags } from '../components/ui/Section.jsx'
-import { awards, csctf } from '../data/awards.js'
+import { SectionHead, Tags } from '../components/ui/Section.jsx'
+import { awards, certifications, csctf } from '../data/awards.js'
 
-const EASE = [0.16, 1, 0.3, 1]
-
-// Le CSCTF 2026 : 27ᵉ sur 1 014 équipes, matérialisé sur une barre de 1 014 traits
+// Le CSCTF 2026 : 27ᵉ place, sans classement relatif au nombre d'équipes
 function Csctf() {
-    const share = (csctf.rank / csctf.teams) * 100
     return (
         <Reveal as="article" className="csctf">
             <div>
@@ -20,9 +16,7 @@ function Csctf() {
                     <Counter to={csctf.rank} />
                     <sup>e</sup>
                 </p>
-                <p className="csctf__of">
-                    sur {csctf.teams.toLocaleString('fr-FR')} équipes · {csctf.players.toLocaleString('fr-FR')} joueurs · top 3 %
-                </p>
+                <p className="csctf__of">place · équipe Granted</p>
             </div>
             <div>
                 <h2 className="award__title">{csctf.name}</h2>
@@ -34,24 +28,20 @@ function Csctf() {
                     </a>
                     , du {csctf.date}.
                 </p>
-                <div className="teams" aria-hidden="true">
-                    <div className="teams__bar">
-                        <span className="teams__label">▼ Granted · 27ᵉ</span>
-                        <motion.span
-                            className="teams__you"
-                            style={{ width: `${share}%`, originX: 0 }}
-                            initial={{ scaleX: 0 }}
-                            whileInView={{ scaleX: 1 }}
-                            viewport={{ once: true }}
-                            transition={{ duration: 1.1, ease: EASE, delay: 0.4 }}
-                        />
-                    </div>
-                    <div className="teams__scale">
-                        <span>1ʳᵉ</span>
-                        <span>507ᵉ</span>
-                        <span>1 014ᵉ</span>
-                    </div>
-                </div>
+                <ul className="csctf__facts">
+                    <li>
+                        <strong>27ᵉ</strong>
+                        <span>place</span>
+                    </li>
+                    <li>
+                        <strong>48 h</strong>
+                        <span>d'épreuve</span>
+                    </li>
+                    <li>
+                        <strong>{csctf.challenges}</strong>
+                        <span>challenges</span>
+                    </li>
+                </ul>
                 <Tags items={csctf.tags} />
             </div>
         </Reveal>
@@ -69,7 +59,7 @@ export default function Awards() {
                     </>
                 }
                 lead="Hackathons et CTF : transformer une idée en solution sous contrainte de temps, en équipe, face à un jury ou à un scoreboard."
-                emblem={{ icon: 'trophy', chips: ['27ᵉ / 1 014', '4 podiums', 'Top 3 % CTF'] }}
+                emblem={{ icon: 'trophy', chips: ['27ᵉ place', '4 podiums', '8 certifications'] }}
             />
 
             <section className="section section--flush-top" aria-label="Palmarès">
@@ -90,6 +80,31 @@ export default function Awards() {
                                         {award.team[0]} : {award.team[1]}
                                     </p>
                                 </div>
+                            </Card>
+                        ))}
+                    </RevealGroup>
+                </div>
+            </section>
+
+            <section className="section section--flush-top" aria-labelledby="certifications-title">
+                <div className="container">
+                    <SectionHead
+                        num="02"
+                        kicker="Certifications"
+                        id="certifications-title"
+                        title={
+                            <>
+                                Huit <span className="accent">certifications</span>.
+                            </>
+                        }
+                        aside="CTF, réseaux, data et fondamentaux de l'IA : les attestations obtenues en 2026."
+                    />
+                    <RevealGroup className="grid-2 certs">
+                        {certifications.map((cert) => (
+                            <Card key={cert.id} variants={revealItem} className="cert">
+                                <p className="cert__date">{cert.date}</p>
+                                <h3 className="cert__title">{cert.title}</h3>
+                                <p className="cert__issuer">{cert.issuer}</p>
                             </Card>
                         ))}
                     </RevealGroup>

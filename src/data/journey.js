@@ -1,4 +1,4 @@
-// Parcours, rôles et engagements (source : ancienne page Parcours)
+// Parcours, rôles et engagements (source : CV 2026)
 
 export const timeline = [
     {
@@ -25,7 +25,7 @@ export const timeline = [
         text: "Élu responsable de classe à l'INSTI pour faire le lien entre la promotion et l'administration, et nommé 2ᵉ Organisateur Général Adjoint du Club RFI Lokossa pour animer la vie culturelle et citoyenne.",
     },
     {
-        period: 'Depuis avril 2026',
+        period: 'Avril 2026 — décembre 2026',
         tag: 'Leadership',
         title: 'Vice-président — Digital Innovation Club (DIC)',
         org: 'INSTI de Lokossa',
@@ -36,22 +36,29 @@ export const timeline = [
         tag: 'Compétitions',
         title: 'Compétitions technologiques & podiums',
         org: 'Hackathons nationaux & challenges CTF',
-        text: "Participation intensive à des compétitions d'innovation et de cybersécurité : 2ᵉ prix Technova, 2ᵉ prix EPITNET/ITNET, demi-finaliste HackByIFRI, finaliste MIABE, 3ᵉ place GENEB et 3ᵉ place Opération Nova CTF.",
+        text: "Participation intensive à des compétitions d'innovation et de cybersécurité : 27ᵉ place au CSCTF 2026, 2ᵉ prix Technova, 2ᵉ prix EPITNET/ITNET, demi-finaliste HackByIFRI, finaliste MIABE, 3ᵉ place GENEB et 3ᵉ place Opération Nova CTF.",
         link: { to: '/distinctions', label: 'Le détail de mes distinctions' },
     },
     {
-        period: '2026 — en cours',
+        period: 'Avril 2026 — présent',
         tag: 'Entrepreneuriat',
-        title: 'Co-fondateur & Directeur Général — Excellence Team',
-        org: 'Initiative numérique collaborative & services IT',
-        text: "Impulsion et direction opérationnelle d'Excellence Team : structuration de l'équipe, pilotage des projets web et backend, développement des partenariats et transition progressive vers une activité formalisée de prestations numériques.",
+        title: 'Co-fondateur & CEO — Sophtera',
+        org: 'Sophtera',
+        text: "Pilotage de l'équipe.",
+    },
+    {
+        period: 'Décembre 2026 — présent',
+        tag: 'Leadership',
+        title: 'Président — Digital Innovation Club (DIC)',
+        org: 'INSTI de Lokossa',
+        text: "Présidence du principal club technologique de l'institut. Coordination opérationnelle du club, suivi des ateliers et des projets, liaison avec les pôles (cybersécurité et réseaux, IA et data).",
     },
     {
         period: "Aujourd'hui",
         tag: 'Maintenant',
-        title: 'Consolidation backend, cybersécurité & réseaux',
+        title: 'Cybersécurité offensive & Backend — en formation vers le DevSecOps',
         org: 'Licence 3 & missions freelance / projets',
-        text: 'Pratique continue du développement Laravel, sécurisation des API selon les normes OWASP, manipulation des protocoles réseaux et durcissement des systèmes Linux.',
+        text: "Je m'appuie sur ma base en cybersécurité offensive, backend, Linux et réseaux pour me former actuellement au DevSecOps : Docker, CI/CD et sécurisation des pipelines. Ce cap est en cours, sans prétendre à une expertise senior.",
         now: true,
     },
 ]
@@ -59,15 +66,15 @@ export const timeline = [
 export const roles = [
     {
         kicker: 'Direction & co-fondation',
-        title: 'Co-fondateur & Directeur Général',
-        org: "Excellence Team · 2026 à aujourd'hui",
-        text: "Co-fondateur et Directeur Général d'Excellence Team, une initiative étudiante évoluant avec rigueur vers une structure orientée services numériques et accompagnement technologique.",
+        title: 'Co-fondateur & CEO',
+        org: 'Sophtera · avril 2026 à aujourd’hui',
+        text: "Pilotage de l'équipe.",
     },
     {
         kicker: 'Bureau exécutif universitaire',
-        title: 'Vice-président',
-        org: 'Digital Innovation Club (DIC) · INSTI Lokossa · depuis avril 2026',
-        text: "Organisation étudiante dédiée à la pratique informatique, au partage de connaissances techniques, aux projets d'innovation et aux technologies émergentes.",
+        title: 'Président',
+        org: 'Digital Innovation Club (DIC) · INSTI Lokossa · depuis décembre 2026',
+        text: "Présidence du club : coordination opérationnelle, suivi des ateliers et des projets, liaison avec les pôles (cybersécurité et réseaux, IA et data). Vice-président d'avril 2026 à décembre 2026.",
     },
     {
         kicker: 'Représentation étudiante',
