@@ -6,7 +6,7 @@ import Counter from '../ui/Counter.jsx'
 import RingBadge from '../ui/RingBadge.jsx'
 
 const STATS = [
-    { value: 27, suffix: 'ᵉ', label: 'place au CSCTF 2026', sub: 'CTF international, 48 h' },
+    { value: 8, label: 'certifications', sub: 'CTF, réseaux, data, IA' },
     { value: 16, label: 'projets documentés', sub: 'backend, sécurité, IoT, IA' },
     { value: 9, label: 'compétitions', sub: 'dont 4 podiums' },
     { text: 'L3', label: 'Informatique & Télécoms', sub: 'INSTI Lokossa' },
@@ -48,9 +48,8 @@ export default function Hero() {
                         <span className="sr-only">, cybersécurité offensive et backend, en formation vers le DevSecOps</span>
                     </h1>
                     <p className="lead hero__lead hero-fade" style={{ '--d': '0.25s' }}>
-                        <strong>Cybersécurité offensive &amp; Backend — en formation vers le DevSecOps.</strong> Je conçois
-                        des API Laravel robustes et je teste leurs failles comme le ferait un attaquant. Étudiant en L3 à
-                        l'INSTI Lokossa, au Bénin, je m'appuie sur Linux, les réseaux et l'IoT pour cette spécialisation.
+                        Étudiant en L3 Informatique et Télécommunications à l'INSTI Lokossa (Bénin). Passionné de
+                        cybersécurité, je me forme actuellement pour m'orienter vers le DevSecOps.
                     </p>
                     <div className="hero__actions hero-fade" style={{ '--d': '0.35s' }}>
                         <Button to="/projets" variant="primary" icon="arrow-right">
@@ -60,13 +59,6 @@ export default function Hero() {
                             Télécharger mon CV
                         </Button>
                         <Button to="/contact">Me contacter</Button>
-                    </div>
-                    <div className="hero__proof hero-fade" style={{ '--d': '0.45s' }}>
-                        <span className="rank-bars" aria-hidden="true" />
-                        <p>
-                            <strong>CSCTF 2026</strong>
-                            27ᵉ place, CTF international
-                        </p>
                     </div>
                 </div>
 

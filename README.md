@@ -33,7 +33,7 @@ Palette d'origine conservée : noir `#050505`, émeraude `#10b981`, bleu `#3b82f
 | `/competences` | `src/pages/Skills.jsx` | Compétences par domaine, apprentissages en cours |
 | `/projets` | `src/pages/Projects.jsx` | Les 16 projets, filtres et fiches techniques |
 | `/parcours` | `src/pages/Journey.jsx` | Frise chronologique, rôles et engagements |
-| `/distinctions` | `src/pages/Awards.jsx` | CSCTF 2026, hackathons, CTF et certifications |
+| `/distinctions` | `src/pages/Awards.jsx` | Hackathons, CTF et certifications |
 | `/contact` | `src/pages/Contact.jsx` | Formulaire, coordonnées, Cal.com |
 
 `/projets#soukdev` ouvre directement la fiche du projet correspondant (fonctionne avec chaque identifiant).

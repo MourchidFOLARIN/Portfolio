@@ -78,32 +78,6 @@
         margin-top: 32px;
     }
 
-    /* Preuve chiffrée sous les boutons */
-    .hero__proof {
-        display: flex;
-        align-items: center;
-        gap: 14px;
-        margin-top: 32px;
-        font-size: 13.5px;
-        line-height: 1.4;
-        color: var(--faint);
-    }
-
-    .hero__proof strong {
-        display: block;
-        color: var(--text);
-        font-size: 14px;
-    }
-
-    .rank-bars {
-        width: 120px;
-        height: 28px;
-        flex: none;
-        background:
-            linear-gradient(var(--primary), var(--primary)) left bottom / 4px 100% no-repeat,
-            repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.18) 0 3px, transparent 3px 6px) 6px bottom / calc(100% - 6px) 40% no-repeat;
-    }
-
     /* Visuel : orbite, disque, portrait, badges */
     .hero__visual {
         position: relative;

@@ -36,7 +36,7 @@ export const timeline = [
         tag: 'Compétitions',
         title: 'Compétitions technologiques & podiums',
         org: 'Hackathons nationaux & challenges CTF',
-        text: "Participation intensive à des compétitions d'innovation et de cybersécurité : 27ᵉ place au CSCTF 2026, 2ᵉ prix Technova, 2ᵉ prix EPITNET/ITNET, demi-finaliste HackByIFRI, finaliste MIABE, 3ᵉ place GENEB et 3ᵉ place Opération Nova CTF.",
+        text: "Participation intensive à des compétitions d'innovation et de cybersécurité : CADEV 2026, Hackathon Cursor × DevDay26, CSCTF 2026, 2ᵉ prix Technova, 2ᵉ prix EPITNET/ITNET, 3ᵉ place Opération Nova CTF, 3ᵉ place GENEB, finaliste MIABE et demi-finaliste HackByIFRI.",
         link: { to: '/distinctions', label: 'Le détail de mes distinctions' },
     },
     {
