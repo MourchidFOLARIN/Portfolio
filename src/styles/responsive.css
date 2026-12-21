@@ -27,8 +27,6 @@
 
         .hero__grid,
         .page-head__grid,
-        .csctf,
-        .csctf__facts,
         .section-head,
         .prose-grid,
         .contact,
@@ -189,10 +187,6 @@
 
         .chip-float--2 {
             right: 0;
-        }
-
-        .hero__proof {
-            margin-top: 28px;
         }
 
         .modal__media {

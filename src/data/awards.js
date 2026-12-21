@@ -1,15 +1,5 @@
 // Compétitions, distinctions et certifications (source : CV 2026).
 // tone : podium (top 3), final (finale / demi-finale), live (en cours)
-export const csctf = {
-    rank: 27,
-    challenges: 111,
-    date: '6–8 nov. 2026',
-    name: 'CSCTF 2026 « Total Warfare »',
-    organizer: { label: 'Chronos Security', url: 'https://2026.chronos-security.ro/' },
-    categories: 'web, crypto, forensics, reverse, OSINT, réseau, pwn et ICS',
-    tags: ['CTF international', 'Cybersécurité', '48 h', "Travail d'équipe"],
-}
-
 export const awards = [
     {
         id: 'cadev',
@@ -30,6 +20,16 @@ export const awards = [
         project: 'Contravo',
         text: "Contravo, le bureau numérique de Sophtera (devis, contrats, factures, paiement). Hackathon organisé par Cursor Bénin et le Club des Devs : candidature vidéo, entretien de présélection (10 équipes), puis build intensif avec les mentors Cursor Bénin et pitch avec démo en direct devant le jury du DevDay26. Sophtera fait partie des 5 équipes finalistes.",
         team: ['Équipe', 'Sophtera'],
+    },
+    {
+        id: 'csctf',
+        place: '27ᵉ place',
+        tone: 'final',
+        year: 'nov. 2026',
+        name: 'CSCTF 2026 « Total Warfare »',
+        project: 'CTF international · 48 h',
+        text: "Avec l'équipe Granted, aux côtés de membres du Digital Innovation Club de l'INSTI. 111 épreuves : web, crypto, forensics, reverse, OSINT, réseau, pwn et ICS. Organisé par Chronos Security, du 6–8 nov. 2026.",
+        team: ['Équipe', 'Granted'],
     },
     {
         id: 'technova',

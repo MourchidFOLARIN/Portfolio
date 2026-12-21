@@ -1,16 +1,14 @@
 import { motion } from 'motion/react'
-import { awards, csctf } from '../../data/awards.js'
+import { awards } from '../../data/awards.js'
 import Button from '../ui/Button.jsx'
 import Reveal, { RevealGroup, revealItem } from '../ui/Reveal.jsx'
 import { SectionHead } from '../ui/Section.jsx'
 
-// Les résultats les plus parlants, en liste simple
-const RESULTS = [
-    { id: 'csctf', place: `${csctf.rank}ᵉ place`, tone: 'podium', name: csctf.name, detail: 'CTF international · 48 h', year: '2026' },
-    ...awards
-        .filter((award) => ['cursor', 'technova', 'epitnet', 'nova'].includes(award.id))
-        .map((award) => ({ ...award, detail: award.project })),
-]
+// Les résultats les plus parlants, en liste simple et au même niveau visuel
+const FEATURED_IDS = ['cursor', 'csctf', 'technova', 'epitnet', 'nova']
+const RESULTS = awards
+    .filter((award) => FEATURED_IDS.includes(award.id))
+    .map((award) => ({ ...award, detail: award.project }))
 
 export default function Palmares() {
     return (

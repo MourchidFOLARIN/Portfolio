@@ -73,7 +73,7 @@ export const seo = {
     '/distinctions': {
         title: 'Compétitions, Distinctions & Certifications | Mourchid FOLARIN',
         description:
-            'Podiums, hackathons nationaux, challenges CTF et certifications de Mourchid FOLARIN : CSCTF 2026 (27ᵉ place), finaliste du Hackathon Cursor × DevDay26, CADEV 2026, Technova Challenge, EPITNET Hackathon, HackByIFRI, MIABE, GENEB, Opération Nova CTF.',
+            'Podiums, hackathons nationaux, challenges CTF et certifications de Mourchid FOLARIN : CADEV 2026, Hackathon Cursor × DevDay26, CSCTF 2026, Technova Challenge, EPITNET Hackathon, Opération Nova CTF, GENEB, MIABE, HackByIFRI.',
     },
     '/contact': {
         title: 'Contact & Rendez-vous | Mourchid FOLARIN',
