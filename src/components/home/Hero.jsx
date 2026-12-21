@@ -48,8 +48,8 @@ export default function Hero() {
                         <span className="sr-only">, cybersécurité offensive et backend, en formation vers le DevSecOps</span>
                     </h1>
                     <p className="lead hero__lead hero-fade" style={{ '--d': '0.25s' }}>
-                        Étudiant en L3 Informatique et Télécommunications à l'INSTI Lokossa (Bénin). Passionné par la
-                        cybersécurité, Linux et les réseaux, je me forme actuellement pour m'orienter vers le DevSecOps.
+                        Étudiant en L3 Informatique et Télécommunications à l'INSTI Lokossa (Bénin). Passionné de
+                        cybersécurité, je me forme actuellement pour m'orienter vers le DevSecOps.
                     </p>
                     <div className="hero__actions hero-fade" style={{ '--d': '0.35s' }}>
                         <Button to="/projets" variant="primary" icon="arrow-right">
