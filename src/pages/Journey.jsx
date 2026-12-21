@@ -21,8 +21,8 @@ export default function Journey() {
                         De Kpondéhou <span className="accent">à l'INSTI</span>.
                     </>
                 }
-                lead="Un parcours construit par la formation, le leadership étudiant, les compétitions et la création d'Excellence Team."
-                emblem={{ icon: 'graduation', chips: ['Bac F3 · mention TB', 'L3 · INSTI', 'DG · Excellence Team'] }}
+                lead="Un parcours construit par la formation, le leadership étudiant, les compétitions et la co-fondation de Sophtera."
+                emblem={{ icon: 'graduation', chips: ['Bac F3 · mention TB', 'L3 · INSTI', 'CEO · Sophtera'] }}
             />
 
             <section className="section section--flush-top" aria-label="Chronologie">

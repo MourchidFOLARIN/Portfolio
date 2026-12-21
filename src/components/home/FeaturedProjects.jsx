@@ -17,7 +17,7 @@ export default function FeaturedProjects() {
                             Des projets <span className="accent">éprouvés</span>.
                         </>
                     }
-                    aside="Quatre de mes quinze projets, chacun avec une mesure de sécurité pensée dès la conception."
+                    aside="Six projets phares parmi seize, chacun avec une mesure de sécurité pensée dès la conception."
                 />
                 <div className="pgrid pgrid--2">
                     {featured.map((id, index) => (
@@ -28,7 +28,7 @@ export default function FeaturedProjects() {
                 </div>
                 <Reveal className="center">
                     <Button to="/projets" icon="arrow-right">
-                        Voir les 15 projets
+                        Voir les 16 projets
                     </Button>
                 </Reveal>
             </div>

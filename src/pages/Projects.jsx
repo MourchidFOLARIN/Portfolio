@@ -15,7 +15,7 @@ export default function Projects() {
     const { hash } = useLocation()
     const { openProject } = useOverlays()
 
-    // /projets#kernel ouvre directement la fiche de Kernel
+    // /projets#soukdev ouvre directement la fiche du projet correspondant
     useEffect(() => {
         const id = decodeURIComponent(hash.slice(1))
         if (projectById[id]) openProject(id)
@@ -29,11 +29,11 @@ export default function Projects() {
                 path="projets"
                 title={
                     <>
-                        Quinze projets, <span className="accent">une même exigence</span>.
+                        Seize projets, <span className="accent">une même exigence</span>.
                     </>
                 }
                 lead="Backend, sécurité des API, pentest, IA et systèmes embarqués. Chaque projet répond à un problème concret : ouvrez une fiche pour voir l'architecture et les mesures de sécurité."
-                emblem={{ icon: 'layers', chips: ['15 projets', '5 en cybersécurité', '4 démos en ligne'] }}
+                emblem={{ icon: 'layers', chips: ['16 projets', '5 en cybersécurité', '4 démos en ligne'] }}
             />
 
             <section className="section section--flush-top" aria-label="Liste des projets">

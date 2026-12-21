@@ -6,7 +6,7 @@ import { SectionHead } from '../ui/Section.jsx'
 
 // Les résultats les plus parlants, en liste simple
 const RESULTS = [
-    { id: 'csctf', place: `${csctf.rank}ᵉ / 1 014`, tone: 'podium', name: csctf.name, detail: 'CTF international · top 3 %', year: '2026' },
+    { id: 'csctf', place: `${csctf.rank}ᵉ place`, tone: 'podium', name: csctf.name, detail: 'CTF international · 48 h', year: '2026' },
     ...awards
         .filter((award) => ['cursor', 'technova', 'epitnet', 'nova'].includes(award.id))
         .map((award) => ({ ...award, detail: award.project })),

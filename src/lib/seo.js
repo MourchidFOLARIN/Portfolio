@@ -39,7 +39,7 @@ export function headHtml(pathname) {
         `<meta property="og:image" content="${m.image}">`,
         `<meta property="og:image:width" content="1200">`,
         `<meta property="og:image:height" content="630">`,
-        `<meta property="og:image:alt" content="Mourchid FOLARIN, Développeur Backend &amp; Cybersécurité">`,
+        `<meta property="og:image:alt" content="Mourchid FOLARIN, Cybersécurité offensive &amp; Backend, en formation vers le DevSecOps">`,
         `<meta name="twitter:card" content="summary_large_image">`,
         `<meta name="twitter:title" content="${escapeAttr(m.ogTitle)}">`,
         `<meta name="twitter:description" content="${escapeAttr(m.ogDescription)}">`,

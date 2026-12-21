@@ -1,6 +1,6 @@
 # Portfolio — Mourchid FOLARIN
 
-Portfolio de **Mourchid FOLARIN**, développeur Backend orienté cybersécurité et réseaux,
+Portfolio de **Mourchid FOLARIN** : cybersécurité offensive & backend, en formation vers le DevSecOps,
 étudiant en **Licence 3 Informatique et Télécommunications** à l'INSTI (UNSTIM).
 
 En ligne : **https://mourchidfolarin.vercel.app**
@@ -28,15 +28,15 @@ Palette d'origine conservée : noir `#050505`, émeraude `#10b981`, bleu `#3b82f
 
 | Route | Fichier | Contenu |
 |---|---|---|
-| `/` | `src/pages/Home.jsx` | Présentation, expertise, 4 projets, palmarès |
+| `/` | `src/pages/Home.jsx` | Présentation, expertise, 6 projets phares, palmarès |
 | `/a-propos` | `src/pages/About.jsx` | Parcours personnel, backend, sécurité, vision |
 | `/competences` | `src/pages/Skills.jsx` | Compétences par domaine, apprentissages en cours |
-| `/projets` | `src/pages/Projects.jsx` | Les 15 projets, filtres et fiches techniques |
+| `/projets` | `src/pages/Projects.jsx` | Les 16 projets, filtres et fiches techniques |
 | `/parcours` | `src/pages/Journey.jsx` | Frise chronologique, rôles et engagements |
-| `/distinctions` | `src/pages/Awards.jsx` | CSCTF 2026, hackathons et CTF |
+| `/distinctions` | `src/pages/Awards.jsx` | CSCTF 2026, hackathons, CTF et certifications |
 | `/contact` | `src/pages/Contact.jsx` | Formulaire, coordonnées, Cal.com |
 
-`/projets#kernel` ouvre directement la fiche du projet Kernel (fonctionne avec chaque identifiant).
+`/projets#soukdev` ouvre directement la fiche du projet correspondant (fonctionne avec chaque identifiant).
 
 ## Où modifier le contenu
 
@@ -46,7 +46,7 @@ Les textes sont séparés de la mise en page :
 |---|---|
 | Coordonnées, réseaux, navigation, lien Cal.com | `src/data/site.js` |
 | Projets (textes, images, filtres, projets de l'accueil) | `src/data/projects.js` |
-| Compétitions et distinctions | `src/data/awards.js` |
+| Compétitions, distinctions et certifications | `src/data/awards.js` |
 | Frise du parcours, rôles | `src/data/journey.js` |
 | Compétences | `src/data/skills.js` |
 | Titres et descriptions des pages (SEO) | `src/data/seo.js` |

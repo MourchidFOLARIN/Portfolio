@@ -1,4 +1,4 @@
-// Les 15 projets. `filters` alimente les filtres de la page Projets,
+// Les 16 projets. `filters` alimente les filtres de la page Projets,
 // `stack` les tags des cartes et `tech` la fiche technique complète.
 // Sans capture d'écran, `cover` décrit la couverture générée (icône + couleur).
 
@@ -14,13 +14,13 @@ export const projects = [
     {
         id: 'contravo',
         title: 'Contravo — Devis, contrats, clients',
-        category: 'Backend · Excellence Team',
+        category: 'Backend · Sophtera',
         filters: ['backend'],
         role: 'Backend',
         summary: 'Faire passer un devis WhatsApp à un dossier signé et payé, sans compte pour le client.',
         image: '/assets/img/contravo.webp',
         stack: ['Next.js', 'PostgreSQL', 'API REST', 'GeniusPay'],
-        desc: "Bureau numérique d'Excellence Team, en test à Cotonou. Mourchid FOLARIN en est le backend : le parcours devis, signature, facture et paiement.",
+        desc: "Bureau numérique de Sophtera, en test à Cotonou. Mourchid FOLARIN en est le backend : le parcours devis, signature, facture et paiement.",
         problem: "Un devis envoyé sur WhatsApp se perd, ne se signe pas, et le paiement n'est pas vérifié.",
         features: [
             'API des devis, contrats et factures, avec numérotation et PDF',
@@ -33,18 +33,18 @@ export const projects = [
         security:
             "Le règlement est confirmé par le serveur, pas par une capture d'écran. Le document signé est scellé pour prouver qu'il n'a pas changé.",
         tech: ['Next.js', 'PostgreSQL', 'API REST', 'Supabase', 'GeniusPay', 'AWS'],
-        status: 'Démo temporairement indisponible (contravo.excellenceteam.site ne répond pas pour le moment).',
+        status: 'Démo temporairement indisponible.',
     },
     {
         id: 'teamhub',
         title: 'WINE — TeamHub',
-        category: 'Backend · Excellence Team',
+        category: 'Backend · Sophtera',
         filters: ['backend'],
         role: 'Backend',
         summary: "Sortir le suivi d'équipe de WhatsApp et d'Excel : projets, tâches, chat et clients au même endroit.",
         image: '/assets/img/teamhub.webp',
         stack: ['Next.js', 'API REST', 'Temps réel', 'CRM'],
-        desc: "Plateforme d'équipe d'Excellence Team, publiée sur teamhub.excellenceteam.site. Mourchid FOLARIN en est le backend : projets, tâches, chat et clients dans un seul espace.",
+        desc: "Plateforme d'équipe de Sophtera. Mourchid FOLARIN en est le backend : projets, tâches, chat et clients dans un seul espace.",
         problem:
             'Les décisions se noient dans WhatsApp, le suivi client tient dans Excel, et personne ne voit les tâches de la semaine.',
         features: [
@@ -59,7 +59,7 @@ export const projects = [
             "Un invité ne voit que les projets partagés avec lui. Les données d'une organisation ne sont pas accessibles aux autres.",
         tech: ['Next.js', 'API REST', 'Temps réel', 'CRM'],
         github: 'https://github.com/octavebahoun/TeamHub',
-        status: 'Démo temporairement indisponible (teamhub.excellenceteam.site ne répond pas pour le moment).',
+        status: 'Démo temporairement indisponible.',
     },
     {
         id: 'soukdev',
@@ -113,31 +113,6 @@ export const projects = [
         url: 'https://tontine-chain-three.vercel.app/',
     },
     {
-        id: 'kernel',
-        title: 'Kernel — Discussion tech & chiffrement',
-        category: 'Backend · Cryptographie',
-        filters: ['backend', 'cybersec'],
-        role: 'Conception & développement',
-        summary:
-            "Montrer en direct, sur un réseau local, ce que voit un attaquant selon l'algorithme de chiffrement symétrique choisi.",
-        image: '/assets/img/kernel.webp',
-        stack: ['Python', 'FastAPI', 'SQLAlchemy', 'Argon2'],
-        desc: "Plateforme de discussion pour une communauté tech, qui sert aussi de support à une présentation sur le chiffrement symétrique : l'administrateur choisit l'algorithme en direct, et un compte « attaquant » observe le trafic local.",
-        problem:
-            "Rendre concret, devant un public, l'effet du choix d'un algorithme de chiffrement sur ce qu'un attaquant peut lire.",
-        features: [
-            'Salons de discussion et comptes membres, administrateur et attaquant',
-            "Choix de l'algorithme de chiffrement en direct par l'administrateur",
-            'Mode démo : vue « coulisses » et démonstration de force brute sur DES',
-            'Base SQLite créée au démarrage avec des comptes de démonstration',
-            'Conçu pour un hotspot ou un LAN de labo, participants informés',
-        ],
-        security:
-            "Mots de passe hachés avec Argon2, cookies de session signés. Usage limité à un réseau que l'on contrôle, avec un cadre éthique écrit.",
-        tech: ['Python', 'FastAPI', 'SQLAlchemy', 'Jinja2', 'Argon2', 'SQLite'],
-        github: 'https://github.com/MourchidFOLARIN/kernel',
-    },
-    {
         id: 'classcast',
         title: 'ClassCast — Écran du prof en direct, sans internet',
         category: 'Réseau local · Pédagogie',
@@ -162,6 +137,32 @@ export const projects = [
             'Page professeur et routes de contrôle limitées à 127.0.0.1, 5 essais de code par minute et par IP, rien écrit sur disque. À ne jamais exposer sur internet.',
         tech: ['Python', 'Flask', 'waitress', 'mss', 'Pillow', 'zeroconf'],
         github: 'https://github.com/MourchidFOLARIN/classcast',
+    },
+    {
+        id: 'convertisseur',
+        title: 'Convertisseur Universel — Encodages & outil CTF',
+        category: 'Cybersécurité · Outil web',
+        filters: ['cybersec'],
+        role: 'Conception & développement',
+        summary:
+            "Convertir un texte dans 39 encodages, y compris la base 5, et dénouer une chaîne CTF à plusieurs couches, entièrement dans le navigateur.",
+        cover: { icon: 'code', tone: 'green', label: 'base5 · 39 encodages' },
+        stack: ['JavaScript', 'HTML5', 'CTF', 'Hors ligne'],
+        desc: "Outil web open source de conversion de texte : 39 encodages synchronisés, dont la base 5, Base64, hexadécimal et Morse. Un analyseur décode les chaînes multicouches et détecte les flags CTF. Tout s'exécute en local, sans serveur.",
+        problem:
+            "En CTF, une chaîne peut empiler plusieurs encodages. Ouvrir un outil par format ralentit l'analyse et fait perdre le fil.",
+        features: [
+            '39 encodages synchronisés : saisie dans un champ, mise à jour de tous les autres',
+            'Base 5, bases classiques, Morse, chiffrements et empreintes en lecture seule',
+            'Analyseur intelligent : décodage multicouche et détection de flags',
+            'Filtres par catégorie, thème sombre ou clair, copie en un clic',
+            'Un seul fichier HTML, aucune dépendance, utilisable hors ligne',
+        ],
+        security:
+            "Le texte n'est jamais envoyé à un serveur. L'affichage est échappé : une chaîne HTML ou JavaScript est montrée comme du texte.",
+        tech: ['JavaScript', 'HTML5', 'CSS', 'Encodages', 'CTF'],
+        github: 'https://github.com/MourchidFOLARIN/convertiseur',
+        url: 'https://mourchidfolarin.github.io/convertiseur/',
     },
     {
         id: 'radar',
@@ -210,6 +211,31 @@ export const projects = [
         security: "Validation rigoureuse des données d'entrée et respect de la confidentialité des profils étudiants.",
         tech: ['Python', 'Random Forest', 'Streamlit', 'MySQL', 'Scikit-Learn', 'Pandas'],
         github: 'https://github.com/MourchidFOLARIN',
+    },
+    {
+        id: 'churn-quest',
+        title: 'Churn Quest — Risque de résiliation',
+        category: 'IA & Data · Prédiction',
+        filters: ['ia'],
+        role: 'Data science & interface',
+        summary:
+            "Estimer le risque de résiliation des abonnés d'un opérateur télécom au Bénin, client par client ou en lot à partir d'un CSV.",
+        cover: { icon: 'chart', tone: 'blue', label: 'churn_quest.py' },
+        stack: ['Python', 'Streamlit', 'scikit-learn', 'Pandas'],
+        desc: "Application ludique de data science : un parcours guidé estime le risque de résiliation d'un abonné télécom au Bénin. Le même modèle traite un client isolé ou un fichier CSV, avec un verdict et des indices sur les facteurs qui pèsent dans la prédiction.",
+        problem:
+            "Un opérateur a besoin d'anticiper les résiliations sans noyer l'équipe dans un tableau opaque de probabilités.",
+        features: [
+            'Mode client : saisie guidée, jauge de risque et verdict',
+            'Mode lot : import CSV, nettoyage et export des résultats',
+            'Modèle supervisé scikit-learn, chargé depuis un fichier joblib',
+            'Indices du détective : les informations qui poussent la probabilité',
+            'Interface Streamlit, utilisable en local',
+        ],
+        security:
+            "Les prédictions restent un outil d'aide à la décision. Les fichiers importés sont traités localement, sans envoi vers un service tiers.",
+        tech: ['Python', 'Streamlit', 'scikit-learn', 'Pandas', 'joblib'],
+        github: 'https://github.com/MourchidFOLARIN/churn-quest',
     },
     {
         id: 'fraud-guard',
@@ -326,12 +352,12 @@ export const projects = [
             'Enregistrement et classement de liens par thématiques',
             'Vérification de la structure et du protocole des URL ajoutées',
             'Moteur de recherche rapide par mots-clés et tags',
-            'Déploiement en ligne accessible en continu',
+            'Interface web pour retrouver et partager les liens de l’équipe',
         ],
         security: "Validation des schémas d'URL pour prévenir les liens malveillants ou mal formés.",
         tech: ['Node.js', 'Express', 'React', 'Sécurité Web', 'Render'],
         github: 'https://github.com/MourchidFOLARIN',
-        url: 'https://link-ptne.onrender.com/',
+        status: 'Démo temporairement indisponible.',
     },
     {
         id: 'stm32-controller',
@@ -381,5 +407,5 @@ export const projects = [
 
 export const projectById = Object.fromEntries(projects.map((project) => [project.id, project]))
 
-// Les quatre projets mis en avant sur l'accueil
-export const featured = ['soukdev', 'contravo', 'tontinechain', 'kernel']
+// Les six projets phares mis en avant sur l'accueil
+export const featured = ['soukdev', 'contravo', 'classcast', 'convertisseur', 'academix', 'churn-quest']

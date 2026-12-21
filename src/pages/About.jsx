@@ -3,6 +3,7 @@ import Button from '../components/ui/Button.jsx'
 import PageHeader from '../components/ui/PageHeader.jsx'
 import Reveal from '../components/ui/Reveal.jsx'
 import ScrollLine from '../components/ui/ScrollLine.jsx'
+import { CV_FILENAME, CV_HREF } from '../data/site.js'
 
 function Chapter({ num, title, children }) {
     return (
@@ -29,7 +30,7 @@ export default function About() {
                 lead={
                     <>
                         Je suis <strong>Mourchid FOLARIN</strong>, étudiant en Licence 3 Informatique &amp; Télécommunications
-                        à l'INSTI Lokossa, entre développement backend, cybersécurité et réseaux.
+                        à l'INSTI Lokossa. Cybersécurité offensive &amp; Backend — en formation vers le DevSecOps.
                     </>
                 }
                 emblem={{ icon: 'shield', chips: ['Bac F3 · 16,7/20', 'OWASP Top 10', 'INSTI Lokossa'] }}
@@ -50,10 +51,15 @@ export default function About() {
                             </div>
                             <div className="profile-card__body">
                                 <p className="profile-card__name">Mourchid FOLARIN</p>
-                                <p className="profile-card__role">Backend · cybersécurité · réseaux</p>
-                                <Button to="/contact" variant="primary" size="sm" icon="arrow-right">
-                                    Me contacter
-                                </Button>
+                                <p className="profile-card__role">Cybersécurité offensive &amp; Backend · vers le DevSecOps</p>
+                                <div className="profile-card__actions">
+                                    <Button to="/contact" variant="primary" size="sm" icon="arrow-right">
+                                        Me contacter
+                                    </Button>
+                                    <Button href={CV_HREF} download={CV_FILENAME} size="sm" icon="download">
+                                        Télécharger mon CV
+                                    </Button>
+                                </div>
                             </div>
                         </Reveal>
                     </aside>
@@ -96,15 +102,16 @@ export default function About() {
                             </p>
                         </Chapter>
 
-                        <Chapter num="04" title="Demain : sécuriser l'embarqué et l'IoT">
+                        <Chapter num="04" title="Cap actuel : me former au DevSecOps">
                             <p>
-                                Mon bac en électrotechnique et mon expérience de formateur en robotique Arduino au TechLab de
-                                Porto-Novo m'ont rendu sensible au monde physique connecté.
+                                Je me forme actuellement pour m'orienter vers le <strong>DevSecOps</strong>. Ce n'est pas encore
+                                un métier que je prétends maîtriser de bout en bout : c'est le cap que je construis à partir de
+                                ma base en cybersécurité offensive, backend, Linux et réseaux.
                             </p>
                             <p>
-                                Mon objectif : faire converger backend et cybersécurité vers la sécurité des{' '}
-                                <strong>systèmes embarqués et de l'IoT</strong> : communications capteurs-serveurs, intégrité du
-                                firmware, environnements industriels.
+                                L'objectif est d'intégrer la sécurité plus tôt dans la livraison : conteneurs Docker, CI/CD et
+                                sécurisation des pipelines. L'IoT et l'embarqué restent un intérêt, nourri par mon bac en
+                                électrotechnique et mon passage au TechLab de Porto-Novo.
                             </p>
                         </Chapter>
 
@@ -113,7 +120,8 @@ export default function About() {
                                 <li>Laboratoires et CTF : tester des exploits et analyser des trames sur des machines de labo.</li>
                                 <li>Hackathons : livrer une solution fonctionnelle en 48 h, en équipe.</li>
                                 <li>Transmission : former des jeunes à la robotique consolide mes propres acquis.</li>
-                                <li>Entrepreneuriat : co-fonder Excellence Team m'apprend la gestion de projet et les délais.</li>
+                                <li>Entrepreneuriat : co-fonder Sophtera m'apprend la gestion de projet et les délais.</li>
+                                <li>DevSecOps : formation en cours sur Docker, CI/CD et la sécurisation des pipelines.</li>
                             </ul>
                         </Chapter>
                     </div>

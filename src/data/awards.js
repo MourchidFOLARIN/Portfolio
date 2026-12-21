@@ -1,9 +1,7 @@
-// Compétitions et distinctions (source : ancienne page Distinctions).
+// Compétitions, distinctions et certifications (source : CV 2026).
 // tone : podium (top 3), final (finale / demi-finale), live (en cours)
 export const csctf = {
     rank: 27,
-    teams: 1014,
-    players: 2223,
     challenges: 111,
     date: '6–8 nov. 2026',
     name: 'CSCTF 2026 « Total Warfare »',
@@ -15,13 +13,13 @@ export const csctf = {
 export const awards = [
     {
         id: 'cadev',
-        place: 'En cours',
+        place: 'Participation',
         tone: 'live',
         year: '2026',
         name: "CADEV 2026 — Coupe d'Afrique des Développeurs",
         project: 'Souk.dev',
-        text: "Compétition panafricaine 100 % en ligne organisée par Systalink (vote du public et jury). Avec Excellence Team, je développe Souk.dev, plateforme d'entraide et marché d'applis pour les développeurs africains, dont je conçois le moteur de déploiement Docker sécurisé.",
-        team: ['Équipe', 'Excellence Team'],
+        text: "Compétition panafricaine 100 % en ligne organisée par Systalink (vote du public et jury). Avec Sophtera, je développe Souk.dev, plateforme d'entraide et marché d'applis pour les développeurs africains, dont je conçois le moteur de déploiement Docker sécurisé.",
+        team: ['Équipe', 'Sophtera'],
     },
     {
         id: 'cursor',
@@ -30,8 +28,8 @@ export const awards = [
         year: 'sept. 2026',
         name: 'Hackathon Cursor × DevDay26',
         project: 'Contravo',
-        text: "Contravo, le bureau numérique d'Excellence Team (devis, contrats, factures, paiement). Hackathon organisé par Cursor Bénin et le Club des Devs : candidature vidéo, entretien de présélection (10 équipes), puis build intensif avec les mentors Cursor Bénin et pitch avec démo en direct devant le jury du DevDay26. Excellence Team fait partie des 5 équipes finalistes.",
-        team: ['Équipe', 'Excellence Team'],
+        text: "Contravo, le bureau numérique de Sophtera (devis, contrats, factures, paiement). Hackathon organisé par Cursor Bénin et le Club des Devs : candidature vidéo, entretien de présélection (10 équipes), puis build intensif avec les mentors Cursor Bénin et pitch avec démo en direct devant le jury du DevDay26. Sophtera fait partie des 5 équipes finalistes.",
+        team: ['Équipe', 'Sophtera'],
     },
     {
         id: 'technova',
@@ -51,7 +49,7 @@ export const awards = [
         name: 'EPITNET / ITNET Hackathon',
         project: 'Générateur automatisé de sites IA',
         text: "Plateforme générant automatiquement des sites vitrines professionnels optimisés à partir de prompts d'utilisateurs, avec pipeline de déploiement et hébergement automatisé.",
-        team: ['Équipe', 'Excellence Team'],
+        team: ['Équipe', 'Sophtera'],
     },
     {
         id: 'nova',
@@ -91,6 +89,58 @@ export const awards = [
         name: 'HackByIFRI',
         project: 'AcademiX',
         text: "Assistant IA destiné à accompagner les étudiants dans leur environnement universitaire : résumés de cours, génération de quiz d'auto-évaluation, gestion des notes et rappels.",
-        team: ['Équipe', 'Team Excellence'],
+        team: ['Équipe', 'Sophtera'],
+    },
+]
+
+// Les 8 certifications du CV 2026, sans doublon Cisco
+export const certifications = [
+    {
+        id: 'hack-the-web',
+        title: 'Hack The Web CTF Certificate',
+        issuer: 'Hack the Web',
+        date: 'décembre 2026',
+    },
+    {
+        id: 'hadoop-spark',
+        title: 'Big Data : Architectures Distribuées avec Hadoop et Spark',
+        issuer: 'StudyRaid',
+        date: 'décembre 2026',
+    },
+    {
+        id: 'cadev-cert',
+        title: 'CERTIFICAT CADEV 2026',
+        issuer: 'Systalink',
+        date: 'novembre 2026',
+    },
+    {
+        id: 'l3mon',
+        title: 'L3MON CTF 2026 : Certificate of Participation',
+        issuer: 'L3montree Cybersecurity GmbH',
+        date: 'novembre 2026',
+    },
+    {
+        id: 'chronos-ctf',
+        title: 'Chronos Security CTF — Participant',
+        issuer: 'Chronos Security',
+        date: 'novembre 2026',
+    },
+    {
+        id: 'ai-basics',
+        title: 'AI Basics Course — Certificate of Achievement',
+        issuer: 'MTN',
+        date: 'novembre 2026',
+    },
+    {
+        id: 'isc2',
+        title: 'ISC2 Candidate',
+        issuer: 'ISC2',
+        date: 'novembre 2026',
+    },
+    {
+        id: 'cisco-networking',
+        title: 'Networking Basics',
+        issuer: 'Cisco Networking Academy',
+        date: 'janvier 2026',
     },
 ]

@@ -1,10 +1,11 @@
 import { motion } from 'motion/react'
 import ContactForm from '../components/contact/ContactForm.jsx'
+import Button from '../components/ui/Button.jsx'
 import CalButton from '../components/ui/CalButton.jsx'
 import Icon from '../components/ui/Icon.jsx'
 import PageHeader from '../components/ui/PageHeader.jsx'
 import Reveal, { RevealGroup, revealItem } from '../components/ui/Reveal.jsx'
-import { profile } from '../data/site.js'
+import { CV_FILENAME, CV_HREF, profile } from '../data/site.js'
 
 const CHANNELS = [
     { label: 'WhatsApp', value: profile.whatsapp.label, href: profile.whatsapp.url, icon: 'whatsapp' },
@@ -58,6 +59,9 @@ export default function Contact() {
                         <CalButton variant="primary" icon="calendar" className="w-full">
                             Réserver 30 min
                         </CalButton>
+                        <Button href={CV_HREF} download={CV_FILENAME} icon="download" className="w-full">
+                            Télécharger mon CV
+                        </Button>
                         <p className="aside-card__note">
                             <span className="dot" aria-hidden="true" /> Lokossa / Cotonou, Bénin · à distance ou en présentiel
                         </p>
